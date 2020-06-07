@@ -1,1 +1,2 @@
-Welcome to the gameshop wiki!
+Witaj na wiki projektu GAMESHOP !
+Projekt >> GAMESHOP << ma na celu stworzenie strony będącej tematycznym sklepem internetowym, jak i stroną, na którwej odwiedzający znajdą artykuły i recenzje branżowe.
