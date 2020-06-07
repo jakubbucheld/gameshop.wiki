@@ -1,6 +1,6 @@
 # **Wstęp**
 
-Projekt >> GAMESHOP << ma na celu stworzenie strony będącej tematycznym sklepem internetowym, jak i stroną, na którwej odwiedzający znajdą artykuły i recenzje branżowe.
+Projekt >> GAMESHOP << ma na celu stworzenie strony będącej tematycznym sklepem internetowym, jak i stroną, na której odwiedzający znajdą artykuły i recenzje branżowe.
 
 ## **Skrótowy cel biznesowy**
 
